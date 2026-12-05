@@ -30,7 +30,7 @@ class GrigliaForTest {
     @Test
     void ilForScorreLeCasellePieneRigaPerRiga() {
         assertEquals(List.of("a", "b", "c", "d", "e", "g", "h", "i", "j", "k", "l"), visti(lettere()));
-    }
+    } 
 
     @Test
     void ilForSuUnaGrigliaVuotaNonEntraMai() {
